@@ -1,0 +1,7 @@
+# GEO Pulse
+
+> Chrome extension that audits any website for ChatGPT, Perplexity, and Claude visibility, checks AI crawler directives and SSR vs JS rendering, and generates ready-to-deploy /llms.txt and JSON-LD Schema fixes.
+
+## Core Pages
+- [Home](https://choi19950104-creator.github.io/geo-pulse/): Product overview, features, and lifetime Pro license details
+- [Privacy Policy](https://choi19950104-creator.github.io/geo-pulse/privacy.html): Local-first activeTab privacy architecture and data handling policy
